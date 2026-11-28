@@ -599,7 +599,7 @@
   inline-size: 0.72em;
   block-size: 0.72em;
   margin-inline-end: 0.3em;
-  vertical-align: -0.02em;
+  vertical-align: -0.15em;               /* the envelope's bottom edge on the baseline (it sits 1.9/12 up its box) */
 }
 
 .w-list { border-block-start: 1px solid var(--color-text); }
