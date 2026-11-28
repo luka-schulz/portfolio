@@ -591,6 +591,17 @@
 .w-count { color: var(--color-muted); font-size: var(--step-3); letter-spacing: var(--tracking-tight); vertical-align: 0.95em; }
 .w-lede  { font-size: var(--step-1); line-height: var(--leading-snug); }
 
+/* A link with its icon inline in running text (like the header's E-mail).
+   The icon scales with the text and never wraps away from its word. */
+.link-icon { white-space: nowrap; }
+.link-icon .icon {
+  display: inline-block;
+  inline-size: 0.72em;
+  block-size: 0.72em;
+  margin-inline-end: 0.3em;
+  vertical-align: -0.02em;
+}
+
 .w-list { border-block-start: 1px solid var(--color-text); }
 .w-row {
   display: grid;
